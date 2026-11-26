@@ -1,0 +1,6 @@
+{
+  "name": "ALL MART",
+  "description": "Every Brand. One Marketplace. B2B FMCG wholesale procurement marketplace connecting retailers with verified distributors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
